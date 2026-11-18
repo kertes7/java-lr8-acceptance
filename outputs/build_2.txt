@@ -1,0 +1,16 @@
+[INFO] Building Приймальні тести TrialPolicy (ЛР8, варіант 0) 1.0.0
+[INFO] Running ua.duikt.acceptance.TrialPolicyAcceptanceTest
+[ERROR] ua.duikt.acceptance.TrialPolicyAcceptanceTest.kyivSummerDateUsesDst -- Time elapsed: 0.008 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <199> but was: <0>
+[ERROR] ua.duikt.acceptance.TrialPolicyAcceptanceTest.registeredTodayKyivButTomorrowInUtc -- Time elapsed: 0.002 s <<< ERROR!
+java.lang.IllegalArgumentException: registered
+[ERROR] ua.duikt.acceptance.TrialPolicyAcceptanceTest.kyivWinterDateDiffersFromUtc -- Time elapsed: 0.003 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <199> but was: <0>
+[ERROR] ua.duikt.acceptance.TrialPolicyAcceptanceTest.justAfterMidnightKyivOnDayEight -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <199> but was: <0>
+[ERROR]   TrialPolicyAcceptanceTest.justAfterMidnightKyivOnDayEight:145 expected: <199> but was: <0>
+[ERROR]   TrialPolicyAcceptanceTest.kyivSummerDateUsesDst:157 expected: <199> but was: <0>
+[ERROR]   TrialPolicyAcceptanceTest.kyivWinterDateDiffersFromUtc:151 expected: <199> but was: <0>
+[ERROR]   TrialPolicyAcceptanceTest.registeredTodayKyivButTomorrowInUtc:170 » IllegalArgument registered
+[ERROR] Tests run: 42, Failures: 3, Errors: 1, Skipped: 0
+[INFO] BUILD FAILURE

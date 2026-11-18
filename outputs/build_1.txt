@@ -1,0 +1,34 @@
+[INFO] Building Приймальні тести TrialPolicy (ЛР8, варіант 0) 1.0.0
+[INFO] Running ua.duikt.acceptance.TrialPolicyAcceptanceTest
+[ERROR] ua.duikt.acceptance.TrialPolicyAcceptanceTest.kyivSummerDateUsesDst -- Time elapsed: 0.007 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <199> but was: <0>
+[ERROR] ua.duikt.acceptance.TrialPolicyAcceptanceTest.trialWithoutCancellation(String, String, int)[5] -- Time elapsed: 0.003 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <199> but was: <0>
+[ERROR] ua.duikt.acceptance.TrialPolicyAcceptanceTest.calendarBoundaries(String, String, int)[2] -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <199> but was: <0>
+[ERROR] ua.duikt.acceptance.TrialPolicyAcceptanceTest.calendarBoundaries(String, String, int)[4] -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <199> but was: <0>
+[ERROR] ua.duikt.acceptance.TrialPolicyAcceptanceTest.calendarBoundaries(String, String, int)[6] -- Time elapsed: 0.001 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <199> but was: <0>
+[ERROR] ua.duikt.acceptance.TrialPolicyAcceptanceTest.calendarBoundaries(String, String, int)[8] -- Time elapsed: 0.001 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <199> but was: <0>
+[ERROR] ua.duikt.acceptance.TrialPolicyAcceptanceTest.kyivWinterDateDiffersFromUtc -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <199> but was: <0>
+[ERROR] ua.duikt.acceptance.TrialPolicyAcceptanceTest.cancelledOnDayEightSameDay -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <199> but was: <0>
+[ERROR] ua.duikt.acceptance.TrialPolicyAcceptanceTest.cancellationBoundary(String, int)[5] -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <199> but was: <0>
+[ERROR] ua.duikt.acceptance.TrialPolicyAcceptanceTest.justAfterMidnightKyivOnDayEight -- Time elapsed: 0.001 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <199> but was: <0>
+[ERROR]   TrialPolicyAcceptanceTest.calendarBoundaries:131 expected: <199> but was: <0>
+[ERROR]   TrialPolicyAcceptanceTest.calendarBoundaries:131 expected: <199> but was: <0>
+[ERROR]   TrialPolicyAcceptanceTest.calendarBoundaries:131 expected: <199> but was: <0>
+[ERROR]   TrialPolicyAcceptanceTest.calendarBoundaries:131 expected: <199> but was: <0>
+[ERROR]   TrialPolicyAcceptanceTest.cancellationBoundary:85 expected: <199> but was: <0>
+[ERROR]   TrialPolicyAcceptanceTest.cancelledOnDayEightSameDay:97 expected: <199> but was: <0>
+[ERROR]   TrialPolicyAcceptanceTest.justAfterMidnightKyivOnDayEight:145 expected: <199> but was: <0>
+[ERROR]   TrialPolicyAcceptanceTest.kyivSummerDateUsesDst:157 expected: <199> but was: <0>
+[ERROR]   TrialPolicyAcceptanceTest.kyivWinterDateDiffersFromUtc:151 expected: <199> but was: <0>
+[ERROR]   TrialPolicyAcceptanceTest.trialWithoutCancellation:69 expected: <199> but was: <0>
+[ERROR] Tests run: 42, Failures: 10, Errors: 0, Skipped: 0
+[INFO] BUILD FAILURE

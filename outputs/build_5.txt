@@ -1,0 +1,13 @@
+[INFO] Building Приймальні тести TrialPolicy (ЛР8, варіант 0) 1.0.0
+[INFO] Running ua.duikt.acceptance.TrialPolicyAcceptanceTest
+[ERROR] ua.duikt.acceptance.TrialPolicyAcceptanceTest.cancelledBeforeRegistered(String)[1] -- Time elapsed: 0.013 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: Expected java.lang.IllegalArgumentException to be thrown, but nothing was thrown.
+[ERROR] ua.duikt.acceptance.TrialPolicyAcceptanceTest.cancelledBeforeRegistered(String)[2] -- Time elapsed: 0.003 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: Expected java.lang.IllegalArgumentException to be thrown, but nothing was thrown.
+[ERROR] ua.duikt.acceptance.TrialPolicyAcceptanceTest.cancelledBeforeRegistered(String)[3] -- Time elapsed: 0.004 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: Expected java.lang.IllegalArgumentException to be thrown, but nothing was thrown.
+[ERROR]   TrialPolicyAcceptanceTest.cancelledBeforeRegistered:210 Expected java.lang.IllegalArgumentException to be thrown, but nothing was thrown.
+[ERROR]   TrialPolicyAcceptanceTest.cancelledBeforeRegistered:210 Expected java.lang.IllegalArgumentException to be thrown, but nothing was thrown.
+[ERROR]   TrialPolicyAcceptanceTest.cancelledBeforeRegistered:210 Expected java.lang.IllegalArgumentException to be thrown, but nothing was thrown.
+[ERROR] Tests run: 42, Failures: 3, Errors: 0, Skipped: 0
+[INFO] BUILD FAILURE

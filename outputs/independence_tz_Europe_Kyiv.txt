@@ -1,0 +1,4 @@
+[INFO] Building Приймальні тести TrialPolicy (ЛР8, варіант 0) 1.0.0
+[INFO] Running ua.duikt.acceptance.TrialPolicyAcceptanceTest
+[INFO] Tests run: 42, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS

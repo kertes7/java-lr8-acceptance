@@ -1,0 +1,22 @@
+[INFO] Building Приймальні тести TrialPolicy (ЛР8, варіант 0) 1.0.0
+[INFO] Running ua.duikt.acceptance.TrialPolicyAcceptanceTest
+[ERROR] ua.duikt.acceptance.TrialPolicyAcceptanceTest.cancelledSameDayAsRegisteredIsValid -- Time elapsed: 0.044 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <0> but was: <199>
+[ERROR] ua.duikt.acceptance.TrialPolicyAcceptanceTest.repeatedCallsAreStable -- Time elapsed: 0.004 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <0> but was: <199>
+[ERROR] ua.duikt.acceptance.TrialPolicyAcceptanceTest.cancellationBoundary(String, int)[1] -- Time elapsed: 0.006 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <0> but was: <199>
+[ERROR] ua.duikt.acceptance.TrialPolicyAcceptanceTest.cancellationBoundary(String, int)[2] -- Time elapsed: 0.003 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <0> but was: <199>
+[ERROR] ua.duikt.acceptance.TrialPolicyAcceptanceTest.cancellationBoundary(String, int)[3] -- Time elapsed: 0.001 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <0> but was: <199>
+[ERROR] ua.duikt.acceptance.TrialPolicyAcceptanceTest.cancellationBoundary(String, int)[4] -- Time elapsed: 0.003 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <0> but was: <199>
+[ERROR]   TrialPolicyAcceptanceTest.cancellationBoundary:85 expected: <0> but was: <199>
+[ERROR]   TrialPolicyAcceptanceTest.cancellationBoundary:85 expected: <0> but was: <199>
+[ERROR]   TrialPolicyAcceptanceTest.cancellationBoundary:85 expected: <0> but was: <199>
+[ERROR]   TrialPolicyAcceptanceTest.cancellationBoundary:85 expected: <0> but was: <199>
+[ERROR]   TrialPolicyAcceptanceTest.cancelledSameDayAsRegisteredIsValid:216 expected: <0> but was: <199>
+[ERROR]   TrialPolicyAcceptanceTest.repeatedCallsAreStable:227 expected: <0> but was: <199>
+[ERROR] Tests run: 42, Failures: 6, Errors: 0, Skipped: 0
+[INFO] BUILD FAILURE
